@@ -14,6 +14,7 @@
 ## 읽는 순서
 
 - [연구 방법과 명제의 형식](RESEARCH.md)
+- [최소 공리 — 상태·경험·반응·폐포, 직관 → 최소 반례](notes/000-minimal-axioms.md)
 - [열린 연구 문제 002~007](PROBLEMS.md)
 - [연구 인계 및 독립 검토 안내](HANDOFF.md)
 - [그림 실험실 — 조작형 수학 예제](https://belorin.github.io/figures/taste/)
