@@ -14,6 +14,9 @@
 ## 읽는 순서
 
 - [연구 방법과 명제의 형식](RESEARCH.md)
+- [열린 연구 문제 002~007](PROBLEMS.md)
+- [연구 인계 및 독립 검토 안내](HANDOFF.md)
+- [그림 실험실 — 조작형 수학 예제](https://belorin.github.io/figures/taste/)
 - [첫 명제 — 불변량과 만남의 불가능성](notes/001-reachability.md)
 - [Lean 형식 증명](Taste/Reachability.lean)
 - [기존 위키의 기초 이론](archive/wiki/taste-calculator-foundations.md)
