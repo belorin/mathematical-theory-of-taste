@@ -1,0 +1,6 @@
+name = "taste"
+version = "0.1.0"
+defaultTargets = ["Taste"]
+
+[[lean_lib]]
+name = "Taste"
