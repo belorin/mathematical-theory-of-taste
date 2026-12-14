@@ -1,0 +1,23 @@
+name: Lean verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject unfinished proofs
+        run: |
+          if grep -REn '\b(sorry|admit|axiom)\b' --include='*.lean' Taste Taste.lean; then
+            echo 'Unfinished proof or explicit axiom found'
+            exit 1
+          fi
+      - uses: leanprover/lean-action@v1
+        with:
+          build: true
