@@ -15,7 +15,9 @@
 
 - [연구 방법과 명제의 형식](RESEARCH.md)
 - [최소 공리 — 상태·경험·반응·폐포, 직관 → 최소 반례](notes/000-minimal-axioms.md)
-- [열린 연구 문제 002~007](PROBLEMS.md)
+- [연구 문제 002~008 및 실험](PROBLEMS.md)
+- [E001 — 작은 취향 세계 전수 조사 (139,299개)](experiments/small-world/README.md)
+- [008 — 창작과 판별의 공진화](notes/008-creation-discrimination.md)
 - [연구 인계 및 독립 검토 안내](HANDOFF.md)
 - [그림 실험실 — 조작형 수학 예제](https://belorin.github.io/figures/taste/)
 - [첫 명제 — 불변량과 만남의 불가능성](notes/001-reachability.md)

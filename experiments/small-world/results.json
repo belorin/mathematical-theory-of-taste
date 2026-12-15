@@ -1,0 +1,1139 @@
+{
+  "counts": {
+    "1,1,1": {
+      "partial_allowed": {
+        "worlds": 2,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 1,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 1,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "1,1,2": {
+      "partial_allowed": {
+        "worlds": 3,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 2,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 0,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "1,2,1": {
+      "partial_allowed": {
+        "worlds": 4,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 1,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 1,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "1,2,2": {
+      "partial_allowed": {
+        "worlds": 9,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 4,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 2,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "1,3,1": {
+      "partial_allowed": {
+        "worlds": 8,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 1,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 1,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "1,3,2": {
+      "partial_allowed": {
+        "worlds": 27,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 8,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 6,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 0,
+        "state_nonmeeting": 0,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "2,1,1": {
+      "partial_allowed": {
+        "worlds": 9,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 2,
+        "state_nonmeeting": 4,
+        "predictive_nonmeeting": 2,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 4,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 2,
+        "state_nonmeeting": 1,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 4,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 2,
+        "state_nonmeeting": 1,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "2,1,2": {
+      "partial_allowed": {
+        "worlds": 25,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 8,
+        "state_nonmeeting": 9,
+        "predictive_nonmeeting": 6,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 16,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 8,
+        "state_nonmeeting": 4,
+        "predictive_nonmeeting": 2,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 8,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 4,
+        "state_nonmeeting": 2,
+        "predictive_nonmeeting": 2,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "2,2,1": {
+      "partial_allowed": {
+        "worlds": 81,
+        "gain": 24,
+        "loss": 20,
+        "gain_stable": 24,
+        "gain_loss": 0,
+        "loss_regain": 12,
+        "noncommuting": 40,
+        "irreversible_merge": 32,
+        "state_nonmeeting": 16,
+        "predictive_nonmeeting": 12,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 8,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 16,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 6,
+        "irreversible_merge": 12,
+        "state_nonmeeting": 1,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 16,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 6,
+        "irreversible_merge": 12,
+        "state_nonmeeting": 1,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "2,2,2": {
+      "partial_allowed": {
+        "worlds": 625,
+        "gain": 192,
+        "loss": 180,
+        "gain_stable": 192,
+        "gain_loss": 0,
+        "loss_regain": 120,
+        "noncommuting": 328,
+        "irreversible_merge": 336,
+        "state_nonmeeting": 81,
+        "predictive_nonmeeting": 72,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 36,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 256,
+        "gain": 96,
+        "loss": 96,
+        "gain_stable": 96,
+        "gain_loss": 0,
+        "loss_regain": 72,
+        "noncommuting": 96,
+        "irreversible_merge": 192,
+        "state_nonmeeting": 16,
+        "predictive_nonmeeting": 12,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 8,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 224,
+        "gain": 96,
+        "loss": 96,
+        "gain_stable": 96,
+        "gain_loss": 0,
+        "loss_regain": 72,
+        "noncommuting": 84,
+        "irreversible_merge": 168,
+        "state_nonmeeting": 14,
+        "predictive_nonmeeting": 12,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 8,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "2,3,1": {
+      "partial_allowed": {
+        "worlds": 729,
+        "gain": 444,
+        "loss": 408,
+        "gain_stable": 252,
+        "gain_loss": 192,
+        "loss_regain": 264,
+        "noncommuting": 570,
+        "irreversible_merge": 386,
+        "state_nonmeeting": 64,
+        "predictive_nonmeeting": 56,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 48,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 64,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 42,
+        "irreversible_merge": 56,
+        "state_nonmeeting": 1,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 64,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 42,
+        "irreversible_merge": 56,
+        "state_nonmeeting": 1,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "2,3,2": {
+      "partial_allowed": {
+        "worlds": 15625,
+        "gain": 10680,
+        "loss": 10368,
+        "gain_stable": 6192,
+        "gain_loss": 4488,
+        "loss_regain": 7632,
+        "noncommuting": 12648,
+        "irreversible_merge": 10712,
+        "state_nonmeeting": 729,
+        "predictive_nonmeeting": 702,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 486,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 4096,
+        "gain": 2856,
+        "loss": 2856,
+        "gain_stable": 1344,
+        "gain_loss": 1512,
+        "loss_regain": 2352,
+        "noncommuting": 2688,
+        "irreversible_merge": 3584,
+        "state_nonmeeting": 64,
+        "predictive_nonmeeting": 56,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 48,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 3968,
+        "gain": 2856,
+        "loss": 2856,
+        "gain_stable": 1344,
+        "gain_loss": 1512,
+        "loss_regain": 2352,
+        "noncommuting": 2604,
+        "irreversible_merge": 3472,
+        "state_nonmeeting": 62,
+        "predictive_nonmeeting": 56,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 48,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "3,1,1": {
+      "partial_allowed": {
+        "worlds": 64,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 30,
+        "state_nonmeeting": 38,
+        "predictive_nonmeeting": 21,
+        "hidden_state": 12,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 27,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 21,
+        "state_nonmeeting": 10,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 27,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 21,
+        "state_nonmeeting": 10,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "3,1,2": {
+      "partial_allowed": {
+        "worlds": 343,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 204,
+        "state_nonmeeting": 171,
+        "predictive_nonmeeting": 126,
+        "hidden_state": 96,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 216,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 168,
+        "state_nonmeeting": 80,
+        "predictive_nonmeeting": 48,
+        "hidden_state": 72,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 162,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 0,
+        "irreversible_merge": 126,
+        "state_nonmeeting": 60,
+        "predictive_nonmeeting": 48,
+        "hidden_state": 72,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "3,2,1": {
+      "partial_allowed": {
+        "worlds": 4096,
+        "gain": 2214,
+        "loss": 1800,
+        "gain_stable": 2214,
+        "gain_loss": 0,
+        "loss_regain": 1260,
+        "noncommuting": 3456,
+        "irreversible_merge": 2940,
+        "state_nonmeeting": 940,
+        "predictive_nonmeeting": 759,
+        "hidden_state": 1488,
+        "predictive_meeting_lost_on_extension": 588,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 729,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 588,
+        "irreversible_merge": 693,
+        "state_nonmeeting": 52,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 729,
+        "gain": 0,
+        "loss": 0,
+        "gain_stable": 0,
+        "gain_loss": 0,
+        "loss_regain": 0,
+        "noncommuting": 588,
+        "irreversible_merge": 693,
+        "state_nonmeeting": 52,
+        "predictive_nonmeeting": 0,
+        "hidden_state": 0,
+        "predictive_meeting_lost_on_extension": 0,
+        "state_meeting_lost_on_extension": 0
+      }
+    },
+    "3,2,2": {
+      "partial_allowed": {
+        "worlds": 117649,
+        "gain": 68400,
+        "loss": 62700,
+        "gain_stable": 68400,
+        "gain_loss": 0,
+        "loss_regain": 49272,
+        "noncommuting": 101592,
+        "irreversible_merge": 98328,
+        "state_nonmeeting": 17361,
+        "predictive_nonmeeting": 16152,
+        "hidden_state": 29088,
+        "predictive_meeting_lost_on_extension": 9228,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total": {
+        "worlds": 46656,
+        "gain": 29592,
+        "loss": 29592,
+        "gain_stable": 29592,
+        "gain_loss": 0,
+        "loss_regain": 24240,
+        "noncommuting": 37632,
+        "irreversible_merge": 44352,
+        "state_nonmeeting": 3328,
+        "predictive_nonmeeting": 2832,
+        "hidden_state": 18144,
+        "predictive_meeting_lost_on_extension": 1968,
+        "state_meeting_lost_on_extension": 0
+      },
+      "total_both_outputs": {
+        "worlds": 45198,
+        "gain": 29592,
+        "loss": 29592,
+        "gain_stable": 29592,
+        "gain_loss": 0,
+        "loss_regain": 24240,
+        "noncommuting": 36456,
+        "irreversible_merge": 42966,
+        "state_nonmeeting": 3224,
+        "predictive_nonmeeting": 2832,
+        "hidden_state": 18144,
+        "predictive_meeting_lost_on_extension": 1968,
+        "state_meeting_lost_on_extension": 0
+      }
+    }
+  },
+  "minimal_examples": {
+    "partial_allowed/gain": {
+      "n": 2,
+      "m": 2,
+      "y": 1,
+      "defined": 3,
+      "cells": [
+        -1,
+        0,
+        0,
+        0
+      ]
+    },
+    "partial_allowed/gain_loss": {
+      "n": 2,
+      "m": 3,
+      "y": 1,
+      "defined": 2,
+      "cells": [
+        -1,
+        -1,
+        0,
+        -1,
+        0,
+        -1
+      ]
+    },
+    "partial_allowed/gain_stable": {
+      "n": 2,
+      "m": 2,
+      "y": 1,
+      "defined": 3,
+      "cells": [
+        -1,
+        0,
+        0,
+        0
+      ]
+    },
+    "partial_allowed/hidden_state": {
+      "n": 3,
+      "m": 1,
+      "y": 1,
+      "defined": 2,
+      "cells": [
+        -1,
+        0,
+        1
+      ]
+    },
+    "partial_allowed/irreversible_merge": {
+      "n": 2,
+      "m": 1,
+      "y": 1,
+      "defined": 2,
+      "cells": [
+        0,
+        0
+      ]
+    },
+    "partial_allowed/loss": {
+      "n": 2,
+      "m": 2,
+      "y": 1,
+      "defined": 1,
+      "cells": [
+        -1,
+        -1,
+        -1,
+        0
+      ]
+    },
+    "partial_allowed/loss_regain": {
+      "n": 2,
+      "m": 2,
+      "y": 1,
+      "defined": 3,
+      "cells": [
+        -1,
+        1,
+        0,
+        0
+      ]
+    },
+    "partial_allowed/noncommuting": {
+      "n": 2,
+      "m": 2,
+      "y": 1,
+      "defined": 2,
+      "cells": [
+        -1,
+        -1,
+        0,
+        1
+      ]
+    },
+    "partial_allowed/predictive_meeting_lost_on_extension": {
+      "n": 2,
+      "m": 2,
+      "y": 1,
+      "defined": 1,
+      "cells": [
+        -1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    "partial_allowed/predictive_nonmeeting": {
+      "n": 2,
+      "m": 1,
+      "y": 1,
+      "defined": 1,
+      "cells": [
+        -1,
+        1
+      ]
+    },
+    "partial_allowed/state_nonmeeting": {
+      "n": 2,
+      "m": 1,
+      "y": 1,
+      "defined": 0,
+      "cells": [
+        -1,
+        -1
+      ]
+    },
+    "total/gain": {
+      "n": 2,
+      "m": 2,
+      "y": 2,
+      "defined": 4,
+      "cells": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "total/gain_loss": {
+      "n": 2,
+      "m": 3,
+      "y": 2,
+      "defined": 6,
+      "cells": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "total/gain_stable": {
+      "n": 2,
+      "m": 2,
+      "y": 2,
+      "defined": 4,
+      "cells": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "total/hidden_state": {
+      "n": 3,
+      "m": 1,
+      "y": 2,
+      "defined": 3,
+      "cells": [
+        0,
+        1,
+        2
+      ]
+    },
+    "total/irreversible_merge": {
+      "n": 2,
+      "m": 1,
+      "y": 1,
+      "defined": 2,
+      "cells": [
+        0,
+        0
+      ]
+    },
+    "total/loss": {
+      "n": 2,
+      "m": 2,
+      "y": 2,
+      "defined": 4,
+      "cells": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "total/loss_regain": {
+      "n": 2,
+      "m": 2,
+      "y": 2,
+      "defined": 4,
+      "cells": [
+        0,
+        2,
+        0,
+        1
+      ]
+    },
+    "total/noncommuting": {
+      "n": 2,
+      "m": 2,
+      "y": 1,
+      "defined": 4,
+      "cells": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "total/predictive_meeting_lost_on_extension": {
+      "n": 2,
+      "m": 2,
+      "y": 2,
+      "defined": 4,
+      "cells": [
+        0,
+        0,
+        2,
+        3
+      ]
+    },
+    "total/predictive_nonmeeting": {
+      "n": 2,
+      "m": 1,
+      "y": 2,
+      "defined": 2,
+      "cells": [
+        0,
+        3
+      ]
+    },
+    "total/state_nonmeeting": {
+      "n": 2,
+      "m": 1,
+      "y": 1,
+      "defined": 2,
+      "cells": [
+        0,
+        1
+      ]
+    },
+    "total_both_outputs/gain": {
+      "n": 2,
+      "m": 2,
+      "y": 2,
+      "defined": 4,
+      "cells": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "total_both_outputs/gain_loss": {
+      "n": 2,
+      "m": 3,
+      "y": 2,
+      "defined": 6,
+      "cells": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "total_both_outputs/gain_stable": {
+      "n": 2,
+      "m": 2,
+      "y": 2,
+      "defined": 4,
+      "cells": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "total_both_outputs/hidden_state": {
+      "n": 3,
+      "m": 1,
+      "y": 2,
+      "defined": 3,
+      "cells": [
+        0,
+        1,
+        2
+      ]
+    },
+    "total_both_outputs/irreversible_merge": {
+      "n": 2,
+      "m": 1,
+      "y": 1,
+      "defined": 2,
+      "cells": [
+        0,
+        0
+      ]
+    },
+    "total_both_outputs/loss": {
+      "n": 2,
+      "m": 2,
+      "y": 2,
+      "defined": 4,
+      "cells": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "total_both_outputs/loss_regain": {
+      "n": 2,
+      "m": 2,
+      "y": 2,
+      "defined": 4,
+      "cells": [
+        0,
+        2,
+        0,
+        1
+      ]
+    },
+    "total_both_outputs/noncommuting": {
+      "n": 2,
+      "m": 2,
+      "y": 1,
+      "defined": 4,
+      "cells": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "total_both_outputs/predictive_meeting_lost_on_extension": {
+      "n": 2,
+      "m": 2,
+      "y": 2,
+      "defined": 4,
+      "cells": [
+        0,
+        0,
+        2,
+        3
+      ]
+    },
+    "total_both_outputs/predictive_nonmeeting": {
+      "n": 2,
+      "m": 1,
+      "y": 2,
+      "defined": 2,
+      "cells": [
+        0,
+        3
+      ]
+    },
+    "total_both_outputs/state_nonmeeting": {
+      "n": 2,
+      "m": 1,
+      "y": 1,
+      "defined": 2,
+      "cells": [
+        0,
+        1
+      ]
+    }
+  }
+}
