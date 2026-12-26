@@ -1,0 +1,791 @@
+{
+ "base_text": {
+  "results": {
+   "numbers": {
+    "reach_depth_6": [
+     68,
+     117
+    ]
+   },
+   "ab_world": {
+    "(0, 0)→(0, -1)": 1,
+    "(0, -1)→(0, 0)": 5,
+    "(0, 1)→(0, -1)": 2,
+    "(0, -1)→(0, 1)": 4
+   },
+   "new_work": {
+    "상태 2": {
+     "아무 일 없음": 448,
+     "도달만 늘어남": 48,
+     "도달과 새 구별": 16
+    },
+    "상태 3": {
+     "아무 일 없음": 359640,
+     "도달만 늘어남": 91206,
+     "도달과 새 구별": 21546
+    }
+   },
+   "four_worlds": {
+    "상태 1": {
+     "완전 도달": 2,
+     "분리만": 0,
+     "비가역만": 0,
+     "둘 다": 0
+    },
+    "상태 2": {
+     "완전 도달": 4,
+     "분리만": 4,
+     "비가역만": 8,
+     "둘 다": 0
+    },
+    "상태 3": {
+     "완전 도달": 144,
+     "분리만": 32,
+     "비가역만": 288,
+     "둘 다": 48
+    },
+    "상태 4": {
+     "완전 도달": 25696,
+     "분리만": 1312,
+     "비가역만": 35648,
+     "둘 다": 2880
+    }
+   }
+  },
+  "checked": {
+   "A·B 세계: 이를 수 있음 = 선호 차이가 정수": 7434,
+   "C가 길을 엶 = 가두는 옛 영역마다 C가 누군가를 내보냄": 295488,
+   "C를 더하면 모두 이를 수 있음": 459,
+   "§3 같은 크기의 두 변화의 길이 6과 2": 1,
+   "§3 곡률 = -1/(1+u²+v²)²": 81,
+   "§4 같은 A, 다른 도착": 1,
+   "§4 순서에 따른 도착": 1,
+   "§5 계량과 행렬식": 1,
+   "§9 깊이 6 이내의 도달 상태 68개와 117개": 1,
+   "가는 데 한 번, 돌아오는 데 다섯 번": 1,
+   "반 칸 떨어진 곳에 이르면 C는 홀수 번": 3280,
+   "상태 둘에서 A·B로 못 만나는 세계는 하나": 1,
+   "세 가지가 모두 있음": 2,
+   "옛 작품들 사이의 새 구별은 새 상태에서만": 472904,
+   "완전 도달 = 분리도 비가역도 없음": 66066,
+   "제자리가 아닌 C는 언제나 둘을 만나게 함": 1,
+   "함께 겪으면 기록의 차이는 그대로, 결코 같아지지 않음": 9840
+  }
+ },
+ "relations": {
+  "results": {
+   "relations": {
+    "n=1": {
+     "relations": 2,
+     "confluent": 2,
+     "locally_confluent_not_confluent": 0,
+     "shapes_ignoring_loops": []
+    },
+    "n=2": {
+     "relations": 16,
+     "confluent": 16,
+     "locally_confluent_not_confluent": 0,
+     "shapes_ignoring_loops": []
+    },
+    "n=3": {
+     "relations": 512,
+     "confluent": 488,
+     "locally_confluent_not_confluent": 0,
+     "shapes_ignoring_loops": []
+    },
+    "n=4": {
+     "relations": 65536,
+     "confluent": 61824,
+     "locally_confluent_not_confluent": 192,
+     "shapes_ignoring_loops": [
+      "0→1, 0→2, 1→0, 1→3"
+     ]
+    }
+   },
+   "partial_deterministic_worlds": {
+    "(1,1)": {
+     "worlds": 2,
+     "fail": 0,
+     "fail_total": 0,
+     "fail_total_commuting": 0,
+     "fail_partial_commuting": 0,
+     "fail_by_defined_transitions": {}
+    },
+    "(2,1)": {
+     "worlds": 9,
+     "fail": 0,
+     "fail_total": 0,
+     "fail_total_commuting": 0,
+     "fail_partial_commuting": 0,
+     "fail_by_defined_transitions": {}
+    },
+    "(2,2)": {
+     "worlds": 81,
+     "fail": 0,
+     "fail_total": 0,
+     "fail_total_commuting": 0,
+     "fail_partial_commuting": 0,
+     "fail_by_defined_transitions": {}
+    },
+    "(2,3)": {
+     "worlds": 729,
+     "fail": 0,
+     "fail_total": 0,
+     "fail_total_commuting": 0,
+     "fail_partial_commuting": 0,
+     "fail_by_defined_transitions": {}
+    },
+    "(3,1)": {
+     "worlds": 64,
+     "fail": 0,
+     "fail_total": 0,
+     "fail_total_commuting": 0,
+     "fail_partial_commuting": 0,
+     "fail_by_defined_transitions": {}
+    },
+    "(3,2)": {
+     "worlds": 4096,
+     "fail": 96,
+     "fail_total": 6,
+     "fail_total_commuting": 0,
+     "fail_partial_commuting": 24,
+     "fail_by_defined_transitions": {
+      "2": 6,
+      "3": 24,
+      "4": 36,
+      "5": 24,
+      "6": 6
+     }
+    }
+   }
+  },
+  "checked": {
+   "003의 최소는 상태 3, 경험 2, 전이 2": 1,
+   "경험이 하나거나 상태가 둘이면 불변량이 완전": 5,
+   "국소 합류 반례는 상태 셋 이하에 없음": 1,
+   "늘 가능하고 순서가 상관없으면 불변량이 완전": 6,
+   "도달의 장벽": 3943010,
+   "만남의 장벽": 394768,
+   "불변량의 완전성 = 합류 = 만남의 추이성": 66066,
+   "상태 넷이면 있음": 1,
+   "상태 둘이면 늘 합류": 1
+  }
+ },
+ "control": {
+  "results": {
+   "interventions": {
+    "상태 1, 제안 1": {
+     "R=1,K=1": 1
+    },
+    "상태 2, 제안 1": {
+     "R=0,K=0": 5,
+     "R=1,K=0": 3,
+     "R=1,K=1": 1
+    },
+    "상태 2, 제안 2": {
+     "R=0,K=0": 17,
+     "R=1,K=0": 39,
+     "R=1,K=1": 25
+    },
+    "상태 3, 제안 1": {
+     "R=0,K=0": 199,
+     "R=1,K=0": 142,
+     "R=1,K=0, 늘 머물 수 있는 상태 없음": 16,
+     "R=1,K=0, 어디에도 머물 수 없음": 16,
+     "R=1,K=1": 2
+    },
+    "상태 3, 제안 2": {
+     "R=0,K=0": 16273,
+     "R=1,K=0": 94968,
+     "R=1,K=0, 늘 머물 수 있는 상태 없음": 27054,
+     "R=1,K=0, 어디에도 머물 수 없음": 358,
+     "R=1,K=1": 6408
+    }
+   },
+   "restless_but_unforced": {
+    "상태 3, 제안 1": {
+     "될 수 있는 상태의 수를 모두 더한 값": 4,
+     "out": [
+      [
+       [
+        1
+       ]
+      ],
+      [
+       [
+        2
+       ]
+      ],
+      [
+       [
+        0,
+        1
+       ]
+      ]
+     ]
+    },
+    "상태 3, 제안 2": {
+     "될 수 있는 상태의 수를 모두 더한 값": 7,
+     "out": [
+      [
+       [
+        1
+       ],
+       [
+        1
+       ]
+      ],
+      [
+       [
+        0
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       [
+        0
+       ],
+       [
+        0
+       ]
+      ]
+     ]
+    }
+   },
+   "monopoly_worlds": {
+    "상태 2, 경험 2": 16,
+    "상태 2, 경험 3": 64,
+    "상태 3, 경험 1": 27,
+    "상태 3, 경험 2": 729,
+    "상태 3, 경험 3": 19683
+   }
+  },
+  "checked": {
+   "K이면 R": 118083,
+   "강제 못 함 = 알려져도 안전한 선택 규칙이 있음": 2672,
+   "강제에 필요한 제안 횟수는 상태 수 - 1 이하": 354157,
+   "늘 머물 수 있는 상태가 하나라도 있으면 K=0": 82092,
+   "막을 수 없는 경험이 없으면 장악 = 직접 제어": 143313,
+   "머물게 하기 = 강제 + 붙잡는 제안": 354157,
+   "모두 거부할 수 있으면 강제되는 것이 없음": 4181,
+   "보호되는 영역 = 막을 수 없는 경험만으로 머물 수 있는 영역": 981453,
+   "보호의 출처": 708452,
+   "상태 둘이면 머물 자유 없는 R=1,K=0은 없음": 1,
+   "위치 정책 전수 = 강제": 354157,
+   "제어의 장벽: 강제 못 함 = Q를 피하는 지킬 수 있는 영역": 826215,
+   "하나라도 있으면 막는 것 말고는 힘이 없음": 981453
+  }
+ },
+ "targets": {
+  "results": {
+   "criterion": {
+    "상태 2, 제안 1": {
+     "worlds": 9,
+     "pairs_implied": 3,
+     "pairs_not_implied": 1,
+     "refuted_in_this_range": 1
+    },
+    "상태 2, 제안 2": {
+     "worlds": 81,
+     "pairs_implied": 3,
+     "pairs_not_implied": 1,
+     "refuted_in_this_range": 1
+    },
+    "상태 3, 제안 1": {
+     "worlds": 343,
+     "pairs_implied": 12,
+     "pairs_not_implied": 13,
+     "refuted_in_this_range": 13
+    },
+    "상태 3, 제안 2": {
+     "worlds": 117649,
+     "pairs_implied": 12,
+     "pairs_not_implied": 13,
+     "refuted_in_this_range": 13
+    },
+    "상태 4, 제안 1": {
+     "worlds": 50625,
+     "pairs_implied": 72,
+     "pairs_not_implied": 153,
+     "refuted_in_this_range": 153
+    }
+   },
+   "order_controls_each_preference": {
+    "작품 1, 반응 1": true,
+    "작품 1, 반응 2": false,
+    "작품 1, 반응 3": false,
+    "작품 1, 반응 4": false,
+    "작품 1, 반응 5": false,
+    "작품 2, 반응 1": true,
+    "작품 2, 반응 2": true,
+    "작품 2, 반응 3": false,
+    "작품 2, 반응 4": false,
+    "작품 2, 반응 5": false,
+    "작품 3, 반응 1": true,
+    "작품 3, 반응 2": true,
+    "작품 3, 반응 3": true,
+    "작품 3, 반응 4": false,
+    "작품 3, 반응 5": false,
+    "작품 4, 반응 1": true,
+    "작품 4, 반응 2": true,
+    "작품 4, 반응 3": true,
+    "작품 4, 반응 4": true,
+    "작품 4, 반응 5": false
+   }
+  },
+  "checked": {
+   "개별 선호 하나 → 순서는 자명할 때뿐": 50,
+   "개별 선호 하나 → 판별 구조는 자명할 때뿐": 50,
+   "기준이 거짓이면 깨는 세계가 있음": 181,
+   "기준이 참이면 어떤 세계에서도 깨지지 않음": 102,
+   "상태 3, 제안 2의 전수에서 거짓인 함의가 모두 실제로 깨짐": 1,
+   "순서 → 개별 선호 ⇔ 반응 단계 ≤ 작품 수": 50,
+   "순서 → 판별 구조는 늘 성립": 20,
+   "판별 구조 → 개별 선호는 반응이 하나일 때뿐": 50,
+   "판별 구조 → 순서는 자명할 때뿐": 20
+  }
+ },
+ "concepts": {
+  "results": {
+   "control_targets": {
+    "worlds": 117649,
+    "pairs": 56,
+    "implied_pairs": 11,
+    "controls_also": {
+     "작품 하나의 선호": [],
+     "모든 작품의 선호": [
+      "작품 하나의 선호",
+      "선호 순서",
+      "판별 구조"
+     ],
+     "선호 순서": [
+      "판별 구조"
+     ],
+     "판별 구조": [],
+     "지평": [],
+     "가소 경험": [],
+     "얻을 수 있는 구별": [],
+     "변화 법칙": [
+      "작품 하나의 선호",
+      "모든 작품의 선호",
+      "선호 순서",
+      "판별 구조",
+      "지평",
+      "가소 경험",
+      "얻을 수 있는 구별"
+     ]
+    }
+   },
+   "four_concepts": {
+    "worlds": 16,
+    "words": 341
+   }
+  },
+  "checked": {
+   "네 개념이 저마다 제 스위치에만 달려 있음": 1024,
+   "스위치를 켜면 엄밀히 커짐": 256,
+   "작품 셋이면 가소 경험이 얻을 수 있는 구별을 정하지 않음": 1,
+   "정해지는 대상은 함께 제어됨": 1294139,
+   "정해지지 않는 대상은 깨지는 세계가 있음": 8
+  }
+ },
+ "one_life": {
+  "results": {
+   "origin": {
+    "(2,1,2) 불가능한 칸 허용": {
+     "worlds": 25,
+     "all_states_differ": 16,
+     "silent_merge": 0,
+     "origin_lost": 0,
+     "shortest_homing": {
+      "0": 9,
+      "1": 16
+     }
+    },
+    "(2,2,1) 불가능한 칸 허용": {
+     "worlds": 81,
+     "all_states_differ": 56,
+     "silent_merge": 16,
+     "origin_lost": 0,
+     "shortest_homing": {
+      "0": 25,
+      "1": 56
+     }
+    },
+    "(2,2,2) 불가능한 칸 허용": {
+     "worlds": 625,
+     "all_states_differ": 544,
+     "silent_merge": 128,
+     "origin_lost": 0,
+     "shortest_homing": {
+      "0": 81,
+      "1": 544
+     }
+    },
+    "(2,3,1) 불가능한 칸 허용": {
+     "worlds": 729,
+     "all_states_differ": 604,
+     "silent_merge": 288,
+     "origin_lost": 0,
+     "shortest_homing": {
+      "0": 125,
+      "1": 604
+     }
+    },
+    "(3,1,1) 불가능한 칸 허용": {
+     "worlds": 64,
+     "all_states_differ": 12,
+     "silent_merge": 0,
+     "origin_lost": 0,
+     "shortest_homing": {
+      "0": 28,
+      "1": 24,
+      "2": 12
+     }
+    },
+    "(3,1,2) 불가능한 칸 허용": {
+     "worlds": 343,
+     "all_states_differ": 150,
+     "silent_merge": 0,
+     "origin_lost": 0,
+     "shortest_homing": {
+      "0": 55,
+      "1": 192,
+      "2": 96
+     }
+    },
+    "(3,1,3) 불가능한 칸 허용": {
+     "worlds": 1000,
+     "all_states_differ": 576,
+     "silent_merge": 0,
+     "origin_lost": 0,
+     "shortest_homing": {
+      "0": 82,
+      "1": 666,
+      "2": 252
+     }
+    },
+    "(3,2,1) 불가능한 칸 허용": {
+     "worlds": 4096,
+     "all_states_differ": 2352,
+     "silent_merge": 1842,
+     "origin_lost": 270,
+     "shortest_homing": {
+      "0": 784,
+      "1": 1698,
+      "2": 1494,
+      "3": 120
+     },
+     "smallest": {
+      "transitions": 4,
+      "count": 54,
+      "example": [
+       [
+        "불가능",
+        "0→a"
+       ],
+       [
+        "0→a",
+        "불가능"
+       ],
+       [
+        "0→a",
+        "0→a"
+       ]
+      ]
+     }
+    },
+    "(3,2,2) 모두 가능": {
+     "worlds": 46656,
+     "all_states_differ": 35640,
+     "silent_merge": 25344,
+     "origin_lost": 4536,
+     "shortest_homing": {
+      "0": 2916,
+      "1": 23868,
+      "2": 19296,
+      "3": 576
+     },
+     "smallest": {
+      "transitions": 6,
+      "count": 4536,
+      "example": [
+       [
+        "0→a",
+        "0→a"
+       ],
+       [
+        "0→a",
+        "1→a"
+       ],
+       [
+        "1→a",
+        "0→a"
+       ]
+      ]
+     }
+    }
+   },
+   "moore_type": {
+    "three_state_worlds": 5832,
+    "origin_lost": 0
+   },
+   "blind": {
+    "상태 2": {
+     "worlds": 16,
+     "mergeable": 12,
+     "blind_full_control": 6,
+     "longest_shortest_word": 1
+    },
+    "상태 3": {
+     "worlds": 729,
+     "mergeable": 549,
+     "blind_full_control": 240,
+     "longest_shortest_word": 4
+    },
+    "상태 4": {
+     "worlds": 65536,
+     "mergeable": 51520,
+     "blind_full_control": 18648,
+     "longest_shortest_word": 9
+    }
+   },
+   "world_from_one_life": {
+    "candidates": 512,
+    "homing_word_length": 17,
+    "records": 116,
+    "pairs_checked": 12496
+   },
+   "control_by_responses": {
+    "worlds_with_full_reach": 18944,
+    "of_which_origin_lost": 1728
+   },
+   "finite_discovery": {
+    "상태 1": 0,
+    "상태 2": 1,
+    "상태 3": 2,
+    "상태 4": 3,
+    "상태 5": 4
+   }
+  },
+  "checked": {
+   "Moore 기계 A: 복제본 둘이면 처음 상태를 앎": 1,
+   "Moore 기계 A: 어느 두 상태도 구별됨": 1,
+   "Moore 기계 A: 첫 실험 뒤에는 모두 q4": 1,
+   "Moore 기계 A: 한 벌로는 처음 상태를 알 수 없음": 1,
+   "가장 긴 최단 합치기 = (상태 수 - 1)의 제곱": 3,
+   "눈먼 완전 제어 = R + 둘씩 합칠 수 있음": 66281,
+   "되돌아올 수 있으면 세계 전체를 앎": 12496,
+   "둘씩 합칠 수 있음 = 한꺼번에 합칠 수 있음": 66281,
+   "말없이 합쳐지는 일이 없으면 처음도 앎": 53619,
+   "반응만 보고 원하는 상태로": 140904,
+   "반응이 상태에만 달리면 상태 셋으로는 처음을 잃지 않음": 1,
+   "상태 N개로 같은 반응을 되풀이하다 바꿀 수 있는 것은 N-1번까지": 5,
+   "상태 셋, 경험 둘이면 처음을 잃을 수 있음": 1,
+   "상태가 둘이거나 경험이 하나면 처음을 알 수 있음": 7,
+   "지금 상태는 언제나 알 수 있음(귀환)": 53619,
+   "처음을 잃는 것은 상태 셋이 모두 다를 때뿐": 4806
+  }
+ },
+ "forking": {
+  "results": {
+   "cells": 10,
+   "books": 1024,
+   "plans": 8,
+   "creation_matched_by_discovery": 30,
+   "discovery_matched_by_creation": 30,
+   "copies_all_agree": {
+    "복제본 2": {
+     "발견 모형": "1",
+     "생성 모형(반반)": "1/2"
+    },
+    "복제본 3": {
+     "발견 모형": "1",
+     "생성 모형(반반)": "1/4"
+    },
+    "복제본 5": {
+     "발견 모형": "1",
+     "생성 모형(반반)": "1/16"
+    },
+    "복제본 10": {
+     "발견 모형": "1",
+     "생성 모형(반반)": "1/512"
+    }
+   }
+  },
+  "checked": {
+   "기록의 확률이 두 모형에서 정확히 같음": 1920,
+   "답안지 확률의 합은 1": 30,
+   "반반일 때 가장 빨리 드러남": 76
+  }
+ },
+ "dimension": {
+  "results": {
+   "irredundant_binary_families": {
+    "작품 2": {
+     "searched_up_to_size": 1,
+     "count_by_size": {
+      "1": 1
+     },
+     "example": {
+      "1": [
+       "01"
+      ]
+     }
+    },
+    "작품 3": {
+     "searched_up_to_size": 3,
+     "count_by_size": {
+      "2": 3
+     },
+     "example": {
+      "2": [
+       "001",
+       "010"
+      ]
+     }
+    },
+    "작품 4": {
+     "searched_up_to_size": 7,
+     "count_by_size": {
+      "2": 3,
+      "3": 16
+     },
+     "example": {
+      "2": [
+       "0011",
+       "0101"
+      ],
+      "3": [
+       "0001",
+       "0010",
+       "0100"
+      ]
+     }
+    },
+    "작품 5": {
+     "searched_up_to_size": 15,
+     "count_by_size": {
+      "3": 140,
+      "4": 125
+     },
+     "example": {
+      "3": [
+       "00001",
+       "00110",
+       "01010"
+      ],
+      "4": [
+       "00001",
+       "00010",
+       "00100",
+       "01000"
+      ]
+     }
+    },
+    "작품 6": {
+     "searched_up_to_size": 6,
+     "count_by_size": {
+      "3": 420,
+      "4": 5400,
+      "5": 1296
+     },
+     "example": {
+      "3": [
+       "000011",
+       "001100",
+       "010101"
+      ],
+      "4": [
+       "000001",
+       "000010",
+       "001100",
+       "010100"
+      ],
+      "5": [
+       "000001",
+       "000010",
+       "000100",
+       "001000",
+       "010000"
+      ]
+     }
+    }
+   },
+   "exchange_laws": {
+    "작품 1, 값 2": {
+     "구별 그대로": {
+      "X": true,
+      "AX": true
+     },
+     "이름만 다른 구별을 하나로": {
+      "X": true,
+      "AX": true
+     }
+    },
+    "작품 2, 값 2": {
+     "구별 그대로": {
+      "X": true,
+      "AX": false
+     },
+     "이름만 다른 구별을 하나로": {
+      "X": true,
+      "AX": true
+     }
+    },
+    "작품 2, 값 3": {
+     "구별 그대로": {
+      "X": true,
+      "AX": false
+     },
+     "이름만 다른 구별을 하나로": {
+      "X": true,
+      "AX": true
+     }
+    },
+    "작품 3, 값 2": {
+     "구별 그대로": {
+      "X": true,
+      "AX": false
+     },
+     "이름만 다른 구별을 하나로": {
+      "X": true,
+      "AX": false
+     }
+    },
+    "작품 3, 값 3": {
+     "구별 그대로": {
+      "X": false,
+      "AX": false
+     },
+     "이름만 다른 구별을 하나로": {
+      "X": false,
+      "AX": false
+     }
+    },
+    "작품 4, 값 2": {
+     "구별 그대로": {
+      "X": false,
+      "AX": false
+     },
+     "이름만 다른 구별을 하나로": {
+      "X": false,
+      "AX": false
+     }
+    }
+   }
+  },
+  "checked": {
+   "가장 큰 묶음의 수 = 작품을 잇는 나무의 수(Cayley)": 5,
+   "이름만 다른 구별을 합쳐도 AX는 실패": 1,
+   "작품 넷이면 이진이어도 X가 실패": 1,
+   "작품 둘: X는 성립, AX는 실패": 1,
+   "작품 셋, 값 셋이면 X가 실패": 1,
+   "작품 셋, 이진이면 X가 성립": 1,
+   "크기는 정확히 ⌈log₂ n⌉부터 n-1까지": 5
+  }
+ }
+}

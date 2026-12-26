@@ -1,6 +1,11 @@
 name = "taste"
 version = "0.1.0"
-defaultTargets = ["Taste"]
+defaultTargets = ["Taste", "TasteQueue"]
 
 [[lean_lib]]
 name = "Taste"
+
+# 대기열 원고(queue/)의 형식 증명. 채택된 결과(Taste)와 섞지 않으려고 따로 둔다.
+[[lean_lib]]
+name = "TasteQueue"
+srcDir = "queue/lean"
