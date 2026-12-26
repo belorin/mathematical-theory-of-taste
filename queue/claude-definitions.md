@@ -86,6 +86,10 @@
 
 이어지는 원고: [최소 질문](claude-questions.md), [동전을 던지는 내면과 스포티파이 메모](claude-coin.md).
 
+**설정을 늘리는 규칙(제안).** 새 설정은 지금의 결론을 무너뜨릴 때만 넣는다.
+
+이어지는 메모: [어긋난 답의 까닭](claude-causes.md), [추천과 만남](claude-meeting.md), [안건의 순서](claude-issues.md).
+
 ## 8. 가까운 선행 연구
 
 검색 요약과 초록까지만 보았고 원문 대조 전이다. 개인 심리학([Molenaar](https://link.springer.com/article/10.1007/s12124-007-9011-1)), 집단과 개인의 어긋남([Fisher 외 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6142277)), 개별 수열의 예측([Feder 외 1992](https://www.ee.technion.ac.il/people/merhav/papers/predindiv.pdf)), 한 소비자의 현시선호([Afriat 계열](https://arxiv.org/abs/2405.08459)), 상태 식별([Lee·Yannakakis 1994](https://doi.org/10.1109/12.272431)), 되돌릴 수 없는 기계의 추론([Rivest·Schapire 1993](https://doi.org/10.1006/inco.1993.1021)).
