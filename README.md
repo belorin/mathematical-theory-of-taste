@@ -23,6 +23,8 @@
 - [E001 — 작은 취향 세계 전수 조사 (139,299개)](experiments/small-world/README.md)
 - [008 — 창작과 판별의 공진화](notes/008-creation-discrimination.md)
 - [연구 인계 및 독립 검토 안내](HANDOFF.md)
+- [대기열 — 채택을 기다리는 원고, 그 형식 증명과 검산](queue/README.md)
+- [문헌 대조 — 어떤 원전을 어디까지 확인했는가](REFERENCES.md)
 - [그림 실험실 — 조작형 수학 예제](https://belorin.github.io/figures/taste/)
 - [첫 명제 — 불변량과 만남의 불가능성](notes/001-reachability.md)
 - [Lean 형식 증명](Taste/Reachability.lean)
@@ -40,6 +42,8 @@ Lean 4와 Lake를 사용한다. 최초 모형은 Lean 기본 라이브러리만 
 ```sh
 lake build
 ```
+
+채택된 결과(`Taste`)와 대기열 원고의 형식 증명(`TasteQueue`)을 함께 빌드한다. 둘은 서로 다른 라이브러리이며, 대기열 쪽은 아직 이 저장소의 결과가 아니다.
 
 [자동 검증 상태](https://github.com/belorin/mathematical-theory-of-taste/actions)에서 실제 결과를 확인한다. 증명 검증, 학술적 신규성, 인간·AI에 대한 실증은 서로 다른 상태다.
 
