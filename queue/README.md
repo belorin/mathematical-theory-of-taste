@@ -16,5 +16,6 @@
 | [claude-coin.md](claude-coin.md) | Claude | 2026-12-26 | 채택 여부, 동전의 크기를 눈금과 함께 적을지, F003의 '보장'을 둘로 나눌지 |
 | [claude-questions.md](claude-questions.md) | 오후의 물음, Claude가 적음 | 2026-12-26 | 채택 여부, 최소 질문 문제를 정식 문제로 둘지 |
 | [claude-definitions.md](claude-definitions.md) | 오후와의 대화, Claude가 정리 | 2026-12-26 | '제안'으로 적힌 정의들, 개인 상수의 목록 |
+| [claude-causes.md](claude-causes.md) | 오후의 물음, Claude가 세움 | 2026-12-26 | 채택 여부, 거짓과 망각을 이렇게 둘지 |
 
 2026-12-26의 원고들은 [수리취향학 0.1](../archive/wiki/mathematical-theory-of-taste.md)의 물음에서 출발하며, 어느 절에서 나왔는지를 원고마다 앞에 표로 적었다. 형식 증명은 [lean/](lean/TasteQueue.lean)에, 전수 조사와 음성 대조는 [checks/](checks/README.md)에 있다. 기댄 문헌은 [문헌 대조](../REFERENCES.md)에 적었다.
