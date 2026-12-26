@@ -8,4 +8,5 @@ import TasteQueue.Concepts
 import TasteQueue.OneLife
 import TasteQueue.Fork
 import TasteQueue.BaseText
+import TasteQueue.Coin
 import TasteQueue.Audit

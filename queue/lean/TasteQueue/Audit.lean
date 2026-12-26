@@ -4,6 +4,7 @@ import TasteQueue.Targets
 import TasteQueue.Fork
 import TasteQueue.Concepts
 import TasteQueue.BaseText
+import TasteQueue.Coin
 
 /-! # 점검
 

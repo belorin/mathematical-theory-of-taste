@@ -6,7 +6,8 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-NAMES = ("base_text", "relations", "control", "targets", "concepts", "one_life", "forking", "dimension")
+NAMES = ("base_text", "relations", "control", "targets", "concepts", "one_life", "forking", "coin",
+         "dimension")
 
 if __name__ == "__main__":
     running = {n: subprocess.Popen([sys.executable, str(HERE / f"{n}.py")], cwd=HERE,
