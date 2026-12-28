@@ -18,6 +18,7 @@
 ## 읽는 순서
 
 - [연구 방법과 명제의 형식](RESEARCH.md)
+- [방법론 증보 — 무엇을 정의하지 않아도 되는가](notes/2026-12-28-assumption-elimination-and-transfer.md) (2026-12-28)
 - [최소 공리 — 상태·경험·반응·폐포, 직관 → 최소 반례](notes/000-minimal-axioms.md)
 - [연구 문제 002~008 및 실험](PROBLEMS.md)
 - [E001 — 작은 취향 세계 전수 조사 (139,299개)](experiments/small-world/README.md)
